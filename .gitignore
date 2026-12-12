@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Data (don't commit GSM8K dataset or generated logs — too large / regeneratable)
+data/
+*.jsonl
+
+# Node / dashboard
+dashboard/node_modules/
+dashboard/dist/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store

@@ -1,0 +1,26 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+
+# LLM gateway (only actually imported in live mode)
+litellm==1.48.0
+
+# ML / routing (Phase 3 — scikit-learn used first, XGBoost optional stretch)
+scikit-learn==1.5.2
+xgboost==2.1.1
+
+# Data processing (experiment analysis)
+pandas==2.2.2
+numpy==1.26.4
+
+# Cache backend (Phase 2 — Redis replaces in-memory dict)
+redis==5.0.8
+
+# Database (Phase 2 — PostgreSQL)
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.34
+
+# Testing
+pytest==8.3.2
+pytest-cov==5.0.0
